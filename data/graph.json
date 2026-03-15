@@ -1,0 +1,2241 @@
+{
+  "nodeData": [
+    {
+      "id": 1,
+      "name": "Web Application\nSecurity",
+      "category": "main",
+      "desc": "Главная тема",
+      "size": 50
+    },
+    {
+      "id": 2,
+      "name": "Уязвимости\nприложений",
+      "category": "cat1",
+      "desc": "Типы и виды уязвимостей",
+      "size": 35
+    },
+    {
+      "id": 3,
+      "name": "Методы\nзащиты",
+      "category": "cat2",
+      "desc": "Способы защиты и предотвращения",
+      "size": 35
+    },
+    {
+      "id": 4,
+      "name": "Инструменты\nтестирования",
+      "category": "cat3",
+      "desc": "Средства для анализа безопасности",
+      "size": 35
+    },
+    {
+      "id": 5,
+      "name": "Процессы &\nОрганизация",
+      "category": "cat4",
+      "desc": "Методология и управление",
+      "size": 35
+    },
+    {
+      "id": 6,
+      "name": "Специализированные\nтемы",
+      "category": "cat5",
+      "desc": "Cloud, DevSecOps, BrowserSec",
+      "size": 35
+    },
+    {
+      "id": 20,
+      "name": "Логика & Browser\nAbuse",
+      "category": "vuln",
+      "desc": "Open Redirect, Clickjacking, Cache",
+      "size": 22
+    },
+    {
+      "id": 21,
+      "name": "Injection атаки",
+      "category": "vuln",
+      "desc": "SQL, Command, NoSQL, Template, CSV",
+      "size": 22
+    },
+    {
+      "id": 22,
+      "name": "Аутентификация",
+      "category": "vuln",
+      "desc": "Brute Force, Session Hijacking",
+      "size": 22
+    },
+    {
+      "id": 23,
+      "name": "Авторизация",
+      "category": "vuln",
+      "desc": "IDOR, Privilege Escalation",
+      "size": 22
+    },
+    {
+      "id": 24,
+      "name": "Client-Side атаки",
+      "category": "vuln",
+      "desc": "XSS, CSRF, DOM-based attacks",
+      "size": 22
+    },
+    {
+      "id": 25,
+      "name": "Конфигурация",
+      "category": "vuln",
+      "desc": "Misconfig, Default credentials",
+      "size": 22
+    },
+    {
+      "id": 26,
+      "name": "Раскрытие данных",
+      "category": "vuln",
+      "desc": "Unencrypted data, leaks, metadata",
+      "size": 22
+    },
+    {
+      "id": 27,
+      "name": "Зависимости",
+      "category": "vuln",
+      "desc": "Known vulnerabilities, patching",
+      "size": 22
+    },
+    {
+      "id": 28,
+      "name": "API Security",
+      "category": "vuln",
+      "desc": "API auth, rate limiting, schema abuse",
+      "size": 22
+    },
+    {
+      "id": 29,
+      "name": "Server-Side\nParser Attacks",
+      "category": "vuln",
+      "desc": "XXE, SSRF, Deserialization",
+      "size": 22
+    },
+    {
+      "id": 201,
+      "name": "Open Redirect",
+      "category": "detail",
+      "desc": "Небезопасные перенаправления",
+      "size": 14
+    },
+    {
+      "id": 202,
+      "name": "Clickjacking",
+      "category": "detail",
+      "desc": "Перехват кликов через iframe",
+      "size": 14
+    },
+    {
+      "id": 203,
+      "name": "Web Cache\nPoisoning",
+      "category": "detail",
+      "desc": "Отравление кэша и deception",
+      "size": 14
+    },
+    {
+      "id": 204,
+      "name": "Relative Path\nOverwrite",
+      "category": "detail",
+      "desc": "RPO и style injection",
+      "size": 14
+    },
+    {
+      "id": 205,
+      "name": "Prototype\nPollution",
+      "category": "detail",
+      "desc": "Загрязнение прототипов JS",
+      "size": 14
+    },
+    {
+      "id": 211,
+      "name": "SQL Injection",
+      "category": "detail",
+      "desc": "Инъекция SQL кода",
+      "size": 14
+    },
+    {
+      "id": 212,
+      "name": "Command Injection",
+      "category": "detail",
+      "desc": "Инъекция системных команд",
+      "size": 14
+    },
+    {
+      "id": 213,
+      "name": "NoSQL Injection",
+      "category": "detail",
+      "desc": "Инъекция в NoSQL БД",
+      "size": 14
+    },
+    {
+      "id": 214,
+      "name": "Template Injection",
+      "category": "detail",
+      "desc": "Server-Side Template Injection",
+      "size": 14
+    },
+    {
+      "id": 215,
+      "name": "CSV Injection",
+      "category": "detail",
+      "desc": "Инъекция формул в CSV",
+      "size": 14
+    },
+    {
+      "id": 221,
+      "name": "Brute Force",
+      "category": "detail",
+      "desc": "Перебор пароля",
+      "size": 14
+    },
+    {
+      "id": 222,
+      "name": "Session Hijacking",
+      "category": "detail",
+      "desc": "Захват сеанса",
+      "size": 14
+    },
+    {
+      "id": 223,
+      "name": "Credential Stuffing",
+      "category": "detail",
+      "desc": "Reuse утекших учетных данных",
+      "size": 14
+    },
+    {
+      "id": 231,
+      "name": "IDOR",
+      "category": "detail",
+      "desc": "Прямое обращение к объектам",
+      "size": 14
+    },
+    {
+      "id": 232,
+      "name": "Escalation",
+      "category": "detail",
+      "desc": "Повышение привилегий",
+      "size": 14
+    },
+    {
+      "id": 241,
+      "name": "Reflected XSS",
+      "category": "detail",
+      "desc": "Отражённая XSS",
+      "size": 14
+    },
+    {
+      "id": 242,
+      "name": "Stored XSS",
+      "category": "detail",
+      "desc": "Сохранённая XSS",
+      "size": 14
+    },
+    {
+      "id": 243,
+      "name": "CSRF",
+      "category": "detail",
+      "desc": "Подделка межсайтового запроса",
+      "size": 14
+    },
+    {
+      "id": 244,
+      "name": "DOM XSS",
+      "category": "detail",
+      "desc": "XSS в DOM и клиентской логике",
+      "size": 14
+    },
+    {
+      "id": 245,
+      "name": "Dangling Markup",
+      "category": "detail",
+      "desc": "DOM-based утечки и обходы CSP",
+      "size": 14
+    },
+    {
+      "id": 251,
+      "name": "Upload Bypass",
+      "category": "detail",
+      "desc": "Обходы ограничений загрузки файлов",
+      "size": 14
+    },
+    {
+      "id": 252,
+      "name": "Default Creds",
+      "category": "detail",
+      "desc": "Дефолтные пароли и hardcoded creds",
+      "size": 14
+    },
+    {
+      "id": 261,
+      "name": "DVCS Leaks",
+      "category": "detail",
+      "desc": ".git/.svn и утечки репозиториев",
+      "size": 14
+    },
+    {
+      "id": 262,
+      "name": "HTTP Header Leaks",
+      "category": "detail",
+      "desc": "Инфоутечки через заголовки/метаданные",
+      "size": 14
+    },
+    {
+      "id": 271,
+      "name": "Supply Chain",
+      "category": "detail",
+      "desc": "Уязвимости в пакетах и цепочке поставок",
+      "size": 14
+    },
+    {
+      "id": 272,
+      "name": "Outdated Libraries",
+      "category": "detail",
+      "desc": "Старые версии и известные CVE",
+      "size": 14
+    },
+    {
+      "id": 281,
+      "name": "JWT flaws",
+      "category": "detail",
+      "desc": "Неверная валидация/алгоритмы токенов",
+      "size": 14
+    },
+    {
+      "id": 282,
+      "name": "OAuth abuse",
+      "category": "detail",
+      "desc": "Ошибки flow и redirect_uri",
+      "size": 14
+    },
+    {
+      "id": 283,
+      "name": "Rate Limit Bypass",
+      "category": "detail",
+      "desc": "Обход ограничений и abuse API",
+      "size": 14
+    },
+    {
+      "id": 284,
+      "name": "GraphQL Abuse",
+      "category": "detail",
+      "desc": "NoSQLi/эксфильтрация через GraphQL",
+      "size": 14
+    },
+    {
+      "id": 291,
+      "name": "XXE",
+      "category": "detail",
+      "desc": "XML External Entity атаки",
+      "size": 14
+    },
+    {
+      "id": 292,
+      "name": "SSRF",
+      "category": "detail",
+      "desc": "Server-Side Request Forgery",
+      "size": 14
+    },
+    {
+      "id": 293,
+      "name": "Deserialization",
+      "category": "detail",
+      "desc": "Insecure deserialization -> RCE",
+      "size": 14
+    },
+    {
+      "id": 294,
+      "name": "SAML Injection",
+      "category": "detail",
+      "desc": "Уязвимости SAML-потока",
+      "size": 14
+    },
+    {
+      "id": 295,
+      "name": "Header Injection",
+      "category": "detail",
+      "desc": "CRLF/Header-based exploitation",
+      "size": 14
+    },
+    {
+      "id": 31,
+      "name": "Input Validation",
+      "category": "protect",
+      "desc": "Проверка входных данных",
+      "size": 22
+    },
+    {
+      "id": 32,
+      "name": "Криптография",
+      "category": "protect",
+      "desc": "Шифрование и хеширование",
+      "size": 22
+    },
+    {
+      "id": 33,
+      "name": "Аутентификация",
+      "category": "protect",
+      "desc": "MFA, OAuth, OIDC, JWT",
+      "size": 22
+    },
+    {
+      "id": 34,
+      "name": "Управление сеансами",
+      "category": "protect",
+      "desc": "Secure cookies, timeouts",
+      "size": 22
+    },
+    {
+      "id": 35,
+      "name": "Контроль доступа",
+      "category": "protect",
+      "desc": "RBAC, ABAC, Least Privilege",
+      "size": 22
+    },
+    {
+      "id": 36,
+      "name": "Security by Design",
+      "category": "protect",
+      "desc": "Threat modeling, Defense in Depth",
+      "size": 22
+    },
+    {
+      "id": 37,
+      "name": "Browser Defenses",
+      "category": "protect",
+      "desc": "CSP, headers, Trusted Types",
+      "size": 22
+    },
+    {
+      "id": 38,
+      "name": "Runtime Protection",
+      "category": "protect",
+      "desc": "WAF, RASP, секреты",
+      "size": 22
+    },
+    {
+      "id": 39,
+      "name": "Identity Hardening",
+      "category": "protect",
+      "desc": "SAML/OIDC/JWT hardening",
+      "size": 22
+    },
+    {
+      "id": 311,
+      "name": "Output Encoding",
+      "category": "detail",
+      "desc": "Кодирование выходных данных",
+      "size": 14
+    },
+    {
+      "id": 312,
+      "name": "Sanitization",
+      "category": "detail",
+      "desc": "Санитизация данных",
+      "size": 14
+    },
+    {
+      "id": 313,
+      "name": "Schema Validation",
+      "category": "detail",
+      "desc": "Валидация JSON/XML схемой",
+      "size": 14
+    },
+    {
+      "id": 321,
+      "name": "TLS/SSL",
+      "category": "detail",
+      "desc": "Защита передачи данных",
+      "size": 14
+    },
+    {
+      "id": 322,
+      "name": "Password Hashing",
+      "category": "detail",
+      "desc": "Argon2/bcrypt/scrypt",
+      "size": 14
+    },
+    {
+      "id": 331,
+      "name": "MFA/2FA",
+      "category": "detail",
+      "desc": "Двухфакторная аутентификация",
+      "size": 14
+    },
+    {
+      "id": 332,
+      "name": "OAuth 2.0",
+      "category": "detail",
+      "desc": "Протокол авторизации",
+      "size": 14
+    },
+    {
+      "id": 333,
+      "name": "OpenID Connect",
+      "category": "detail",
+      "desc": "Слой идентификации над OAuth",
+      "size": 14
+    },
+    {
+      "id": 341,
+      "name": "SameSite Cookies",
+      "category": "detail",
+      "desc": "Снижение риска CSRF",
+      "size": 14
+    },
+    {
+      "id": 342,
+      "name": "Session Rotation",
+      "category": "detail",
+      "desc": "Ротация идентификаторов сессий",
+      "size": 14
+    },
+    {
+      "id": 351,
+      "name": "RBAC/ABAC",
+      "category": "detail",
+      "desc": "Ролевой и атрибутный доступ",
+      "size": 14
+    },
+    {
+      "id": 352,
+      "name": "Least Privilege",
+      "category": "detail",
+      "desc": "Минимально необходимые права",
+      "size": 14
+    },
+    {
+      "id": 361,
+      "name": "Threat Modeling",
+      "category": "detail",
+      "desc": "STRIDE/LINDDUN и модели угроз",
+      "size": 14
+    },
+    {
+      "id": 362,
+      "name": "Secure Code Review",
+      "category": "detail",
+      "desc": "Ревью с security-чеклистами",
+      "size": 14
+    },
+    {
+      "id": 371,
+      "name": "CSP",
+      "category": "detail",
+      "desc": "Content Security Policy",
+      "size": 14
+    },
+    {
+      "id": 372,
+      "name": "Security Headers",
+      "category": "detail",
+      "desc": "HSTS, XFO, XCTO, Referrer-Policy",
+      "size": 14
+    },
+    {
+      "id": 373,
+      "name": "Trusted Types",
+      "category": "detail",
+      "desc": "Защита от DOM XSS в браузере",
+      "size": 14
+    },
+    {
+      "id": 381,
+      "name": "WAF",
+      "category": "detail",
+      "desc": "Web Application Firewall",
+      "size": 14
+    },
+    {
+      "id": 382,
+      "name": "RASP",
+      "category": "detail",
+      "desc": "Runtime Application Self Protection",
+      "size": 14
+    },
+    {
+      "id": 383,
+      "name": "Secret Management",
+      "category": "detail",
+      "desc": "Безопасное хранение секретов",
+      "size": 14
+    },
+    {
+      "id": 391,
+      "name": "JWT Validation",
+      "category": "detail",
+      "desc": "Проверка подписи/alg/aud/iss",
+      "size": 14
+    },
+    {
+      "id": 392,
+      "name": "SAML Hardening",
+      "category": "detail",
+      "desc": "Защита assertions и подписей",
+      "size": 14
+    },
+    {
+      "id": 393,
+      "name": "OAuth/OIDC Best\nPractices",
+      "category": "detail",
+      "desc": "PKCE, state, nonce, redirect whitelist",
+      "size": 14
+    },
+    {
+      "id": 41,
+      "name": "SAST",
+      "category": "tool",
+      "desc": "Статический анализ кода",
+      "size": 22
+    },
+    {
+      "id": 42,
+      "name": "DAST",
+      "category": "tool",
+      "desc": "Динамическое тестирование",
+      "size": 22
+    },
+    {
+      "id": 43,
+      "name": "SCA",
+      "category": "tool",
+      "desc": "Анализ зависимостей",
+      "size": 22
+    },
+    {
+      "id": 44,
+      "name": "Разведка",
+      "category": "tool",
+      "desc": "Reconnaissance tools",
+      "size": 22
+    },
+    {
+      "id": 45,
+      "name": "Практика",
+      "category": "tool",
+      "desc": "Уязвимые приложения для обучения",
+      "size": 22
+    },
+    {
+      "id": 46,
+      "name": "Offensive Tools",
+      "category": "tool",
+      "desc": "Инструменты эксплуатации",
+      "size": 22
+    },
+    {
+      "id": 47,
+      "name": "Detecting Tools",
+      "category": "tool",
+      "desc": "Инструменты обнаружения",
+      "size": 22
+    },
+    {
+      "id": 48,
+      "name": "Preventing Tools",
+      "category": "tool",
+      "desc": "Инструменты предотвращения",
+      "size": 22
+    },
+    {
+      "id": 49,
+      "name": "Proxy & Utility",
+      "category": "tool",
+      "desc": "Прокси и универсальные утилиты",
+      "size": 22
+    },
+    {
+      "id": 411,
+      "name": "Semgrep",
+      "category": "detail",
+      "desc": "SAST инструмент",
+      "size": 14
+    },
+    {
+      "id": 412,
+      "name": "SonarQube",
+      "category": "detail",
+      "desc": "Анализ кода",
+      "size": 14
+    },
+    {
+      "id": 413,
+      "name": "CodeQL",
+      "category": "detail",
+      "desc": "Code query-based SAST",
+      "size": 14
+    },
+    {
+      "id": 421,
+      "name": "Burp Suite",
+      "category": "detail",
+      "desc": "Web security testing",
+      "size": 14
+    },
+    {
+      "id": 422,
+      "name": "OWASP ZAP",
+      "category": "detail",
+      "desc": "Бесплатный DAST",
+      "size": 14
+    },
+    {
+      "id": 423,
+      "name": "Nuclei",
+      "category": "detail",
+      "desc": "Шаблонный сканер",
+      "size": 14
+    },
+    {
+      "id": 424,
+      "name": "WAScan",
+      "category": "detail",
+      "desc": "Black-box web scanner",
+      "size": 14
+    },
+    {
+      "id": 425,
+      "name": "WPScan",
+      "category": "detail",
+      "desc": "WordPress scanner",
+      "size": 14
+    },
+    {
+      "id": 431,
+      "name": "Nmap",
+      "category": "detail",
+      "desc": "Сканирование портов",
+      "size": 14
+    },
+    {
+      "id": 432,
+      "name": "Subfinder",
+      "category": "detail",
+      "desc": "Поиск поддоменов",
+      "size": 14
+    },
+    {
+      "id": 433,
+      "name": "Sublist3r",
+      "category": "detail",
+      "desc": "Subdomain enumeration",
+      "size": 14
+    },
+    {
+      "id": 434,
+      "name": "Shodan/Censys",
+      "category": "detail",
+      "desc": "Поиск exposed сервисов",
+      "size": 14
+    },
+    {
+      "id": 435,
+      "name": "urlscan.io",
+      "category": "detail",
+      "desc": "Анализ веб-ресурсов",
+      "size": 14
+    },
+    {
+      "id": 451,
+      "name": "HackTheBox",
+      "category": "detail",
+      "desc": "Интерактивное обучение",
+      "size": 14
+    },
+    {
+      "id": 452,
+      "name": "TryHackMe",
+      "category": "detail",
+      "desc": "Лабораторные работы",
+      "size": 14
+    },
+    {
+      "id": 453,
+      "name": "OWASP Juice Shop",
+      "category": "detail",
+      "desc": "Уязвимое учебное приложение",
+      "size": 14
+    },
+    {
+      "id": 454,
+      "name": "PortSwigger\nAcademy",
+      "category": "detail",
+      "desc": "Практические web labs",
+      "size": 14
+    },
+    {
+      "id": 455,
+      "name": "XSS Game",
+      "category": "detail",
+      "desc": "Практика XSS в challenge-формате",
+      "size": 14
+    },
+    {
+      "id": 461,
+      "name": "sqlmap",
+      "category": "detail",
+      "desc": "Автоматизация SQLi",
+      "size": 14
+    },
+    {
+      "id": 462,
+      "name": "commix",
+      "category": "detail",
+      "desc": "Эксплуатация command injection",
+      "size": 14
+    },
+    {
+      "id": 463,
+      "name": "XSStrike",
+      "category": "detail",
+      "desc": "Поиск/фаззинг XSS",
+      "size": 14
+    },
+    {
+      "id": 464,
+      "name": "wfuzz",
+      "category": "detail",
+      "desc": "Web fuzzing и brute force",
+      "size": 14
+    },
+    {
+      "id": 465,
+      "name": "tplmap",
+      "category": "detail",
+      "desc": "SSTI detection/exploitation",
+      "size": 14
+    },
+    {
+      "id": 466,
+      "name": "XSRFProbe",
+      "category": "detail",
+      "desc": "CSRF audit toolkit",
+      "size": 14
+    },
+    {
+      "id": 467,
+      "name": "dtd-finder",
+      "category": "detail",
+      "desc": "Поиск DTD для XXE",
+      "size": 14
+    },
+    {
+      "id": 468,
+      "name": "Weevely",
+      "category": "detail",
+      "desc": "Webshell framework",
+      "size": 14
+    },
+    {
+      "id": 471,
+      "name": "retire.js",
+      "category": "detail",
+      "desc": "Проверка JS-библиотек на CVE",
+      "size": 14
+    },
+    {
+      "id": 472,
+      "name": "gitleaks",
+      "category": "detail",
+      "desc": "Поиск секретов и токенов",
+      "size": 14
+    },
+    {
+      "id": 473,
+      "name": "bXSS",
+      "category": "detail",
+      "desc": "Blind XSS detection",
+      "size": 14
+    },
+    {
+      "id": 474,
+      "name": "malware-jail",
+      "category": "detail",
+      "desc": "Анализ JS malware payloads",
+      "size": 14
+    },
+    {
+      "id": 475,
+      "name": "OpenRASP",
+      "category": "detail",
+      "desc": "RASP-подход к детектированию",
+      "size": 14
+    },
+    {
+      "id": 481,
+      "name": "DOMPurify",
+      "category": "detail",
+      "desc": "Санитизация HTML/DOM",
+      "size": 14
+    },
+    {
+      "id": 482,
+      "name": "js-xss",
+      "category": "detail",
+      "desc": "Whitelist-based HTML sanitizer",
+      "size": 14
+    },
+    {
+      "id": 483,
+      "name": "Csper",
+      "category": "detail",
+      "desc": "Построение/оценка CSP",
+      "size": 14
+    },
+    {
+      "id": 484,
+      "name": "Acra",
+      "category": "detail",
+      "desc": "Защита данных в БД",
+      "size": 14
+    },
+    {
+      "id": 491,
+      "name": "mitmproxy",
+      "category": "detail",
+      "desc": "Интерактивный HTTPS proxy",
+      "size": 14
+    },
+    {
+      "id": 492,
+      "name": "Charles",
+      "category": "detail",
+      "desc": "HTTP/HTTPS proxy мониторинг",
+      "size": 14
+    },
+    {
+      "id": 493,
+      "name": "CyberChef",
+      "category": "detail",
+      "desc": "Swiss Army Knife для data ops",
+      "size": 14
+    },
+    {
+      "id": 494,
+      "name": "Dnslogger",
+      "category": "detail",
+      "desc": "Логирование DNS callbacks",
+      "size": 14
+    },
+    {
+      "id": 51,
+      "name": "SDL",
+      "category": "process",
+      "desc": "Security Development Lifecycle",
+      "size": 22
+    },
+    {
+      "id": 52,
+      "name": "Vulnerability Management",
+      "category": "process",
+      "desc": "Управление уязвимостями",
+      "size": 22
+    },
+    {
+      "id": 53,
+      "name": "Incident Response",
+      "category": "process",
+      "desc": "Реагирование на инциденты",
+      "size": 22
+    },
+    {
+      "id": 54,
+      "name": "Compliance",
+      "category": "process",
+      "desc": "Соответствие стандартам",
+      "size": 22
+    },
+    {
+      "id": 55,
+      "name": "Knowledge Sources",
+      "category": "process",
+      "desc": "Digests, блоги и исследования",
+      "size": 22
+    },
+    {
+      "id": 56,
+      "name": "Community &\nBug Bounty",
+      "category": "process",
+      "desc": "Комьюнити и bug bounty методики",
+      "size": 22
+    },
+    {
+      "id": 57,
+      "name": "Testing Methodology",
+      "category": "process",
+      "desc": "Чеклисты и методологии pentest",
+      "size": 22
+    },
+    {
+      "id": 511,
+      "name": "Threat Modeling",
+      "category": "detail",
+      "desc": "Моделирование угроз",
+      "size": 14
+    },
+    {
+      "id": 512,
+      "name": "Code Review",
+      "category": "detail",
+      "desc": "Рецензирование кода",
+      "size": 14
+    },
+    {
+      "id": 513,
+      "name": "Shift Left Security",
+      "category": "detail",
+      "desc": "Раннее встраивание security",
+      "size": 14
+    },
+    {
+      "id": 521,
+      "name": "CVSS Scoring",
+      "category": "detail",
+      "desc": "Оценка уязвимостей",
+      "size": 14
+    },
+    {
+      "id": 522,
+      "name": "Remediation",
+      "category": "detail",
+      "desc": "Исправление уязвимостей",
+      "size": 14
+    },
+    {
+      "id": 523,
+      "name": "Retest & Verification",
+      "category": "detail",
+      "desc": "Повторная проверка фиксов",
+      "size": 14
+    },
+    {
+      "id": 531,
+      "name": "Playbooks",
+      "category": "detail",
+      "desc": "Пошаговые сценарии реагирования",
+      "size": 14
+    },
+    {
+      "id": 532,
+      "name": "Forensics",
+      "category": "detail",
+      "desc": "Сбор и анализ артефактов",
+      "size": 14
+    },
+    {
+      "id": 541,
+      "name": "OWASP Top 10",
+      "category": "detail",
+      "desc": "Топ-10 уязвимостей",
+      "size": 14
+    },
+    {
+      "id": 542,
+      "name": "OWASP ASVS",
+      "category": "detail",
+      "desc": "Стандарты верификации",
+      "size": 14
+    },
+    {
+      "id": 543,
+      "name": "OWASP WSTG",
+      "category": "detail",
+      "desc": "Testing guide для web-приложений",
+      "size": 14
+    },
+    {
+      "id": 551,
+      "name": "Hacker101",
+      "category": "detail",
+      "desc": "Дайджест и учебные материалы",
+      "size": 14
+    },
+    {
+      "id": 552,
+      "name": "Daily Swig",
+      "category": "detail",
+      "desc": "Новости и исследования безопасности",
+      "size": 14
+    },
+    {
+      "id": 553,
+      "name": "PayloadsAllTheThings",
+      "category": "detail",
+      "desc": "База payload для тестирования",
+      "size": 14
+    },
+    {
+      "id": 554,
+      "name": "PortSwigger\nResearch",
+      "category": "detail",
+      "desc": "Статьи и практики web security",
+      "size": 14
+    },
+    {
+      "id": 561,
+      "name": "awesome-bug-bounty",
+      "category": "detail",
+      "desc": "Подборка программ и writeups",
+      "size": 14
+    },
+    {
+      "id": 562,
+      "name": "bug-bounty-reference",
+      "category": "detail",
+      "desc": "Каталог bug bounty кейсов",
+      "size": 14
+    },
+    {
+      "id": 563,
+      "name": "r/websecurity",
+      "category": "detail",
+      "desc": "Профильное сообщество",
+      "size": 14
+    },
+    {
+      "id": 564,
+      "name": "StackOverflow\nSecurity",
+      "category": "detail",
+      "desc": "Обсуждения и Q&A",
+      "size": 14
+    },
+    {
+      "id": 571,
+      "name": "Bug Hunters\nMethodology",
+      "category": "detail",
+      "desc": "Методика поиска уязвимостей",
+      "size": 14
+    },
+    {
+      "id": 572,
+      "name": "Web Pentest Notes",
+      "category": "detail",
+      "desc": "Практические заметки по pentest",
+      "size": 14
+    },
+    {
+      "id": 573,
+      "name": "CTF Field Guide",
+      "category": "detail",
+      "desc": "Практика техники через CTF",
+      "size": 14
+    },
+    {
+      "id": 61,
+      "name": "Cloud Security",
+      "category": "special",
+      "desc": "AWS, Azure, GCP security",
+      "size": 22
+    },
+    {
+      "id": 62,
+      "name": "DevSecOps",
+      "category": "special",
+      "desc": "CI/CD security integration",
+      "size": 22
+    },
+    {
+      "id": 63,
+      "name": "Архитектура",
+      "category": "special",
+      "desc": "Microservices, API Gateway",
+      "size": 22
+    },
+    {
+      "id": 64,
+      "name": "Zero Trust",
+      "category": "special",
+      "desc": "Never trust, always verify",
+      "size": 22
+    },
+    {
+      "id": 65,
+      "name": "Browser\nExploitation",
+      "category": "special",
+      "desc": "SOP bypass, UXSS, engine bugs",
+      "size": 22
+    },
+    {
+      "id": 66,
+      "name": "Cloud Pentest\nScenarios",
+      "category": "special",
+      "desc": "AWS/Azure attack chains",
+      "size": 22
+    },
+    {
+      "id": 67,
+      "name": "Federation Security",
+      "category": "special",
+      "desc": "OAuth/OIDC/JWT/SAML",
+      "size": 22
+    },
+    {
+      "id": 68,
+      "name": "Evasion\nTechniques",
+      "category": "special",
+      "desc": "CSP/WAF/XXE bypasses",
+      "size": 22
+    },
+    {
+      "id": 69,
+      "name": "OSINT & Recon",
+      "category": "special",
+      "desc": "Сбор и корреляция внешних данных",
+      "size": 22
+    },
+    {
+      "id": 611,
+      "name": "Kubernetes",
+      "category": "detail",
+      "desc": "K8s security",
+      "size": 14
+    },
+    {
+      "id": 612,
+      "name": "Container Security",
+      "category": "detail",
+      "desc": "Docker security",
+      "size": 14
+    },
+    {
+      "id": 613,
+      "name": "S3 Bucket Security",
+      "category": "detail",
+      "desc": "Ошибки конфигурации облачных бакетов",
+      "size": 14
+    },
+    {
+      "id": 621,
+      "name": "CI/CD Security",
+      "category": "detail",
+      "desc": "Pipeline security",
+      "size": 14
+    },
+    {
+      "id": 622,
+      "name": "IaC Security",
+      "category": "detail",
+      "desc": "Infrastructure as Code",
+      "size": 14
+    },
+    {
+      "id": 623,
+      "name": "Secret Scanning in CI",
+      "category": "detail",
+      "desc": "Предотвращение утечек в пайплайне",
+      "size": 14
+    },
+    {
+      "id": 631,
+      "name": "API Gateway",
+      "category": "detail",
+      "desc": "Единая точка контроля API",
+      "size": 14
+    },
+    {
+      "id": 632,
+      "name": "Microservices\nIsolation",
+      "category": "detail",
+      "desc": "Сегментация и mTLS между сервисами",
+      "size": 14
+    },
+    {
+      "id": 641,
+      "name": "Continuous Verification",
+      "category": "detail",
+      "desc": "Постоянная проверка идентичности",
+      "size": 14
+    },
+    {
+      "id": 642,
+      "name": "Context-Aware Access",
+      "category": "detail",
+      "desc": "Контекстный контроль доступа",
+      "size": 14
+    },
+    {
+      "id": 651,
+      "name": "SOP/UXSS",
+      "category": "detail",
+      "desc": "Bypass same-origin и UXSS-сценарии",
+      "size": 14
+    },
+    {
+      "id": 652,
+      "name": "Site Isolation",
+      "category": "detail",
+      "desc": "Изоляция рендереров и границы trust",
+      "size": 14
+    },
+    {
+      "id": 653,
+      "name": "V8/WebKit Exploit",
+      "category": "detail",
+      "desc": "Эксплуатация уязвимостей движков",
+      "size": 14
+    },
+    {
+      "id": 661,
+      "name": "AWS S3/IAM",
+      "category": "detail",
+      "desc": "Ошибки прав и экспонирование данных",
+      "size": 14
+    },
+    {
+      "id": 662,
+      "name": "Azure Misconfig",
+      "category": "detail",
+      "desc": "Типовые ошибки Azure security",
+      "size": 14
+    },
+    {
+      "id": 663,
+      "name": "Cloud Metadata SSRF",
+      "category": "detail",
+      "desc": "Доступ к metadata endpoints",
+      "size": 14
+    },
+    {
+      "id": 671,
+      "name": "OAuth Attacks",
+      "category": "detail",
+      "desc": "Ошибки в авторизационных flow",
+      "size": 14
+    },
+    {
+      "id": 672,
+      "name": "JWT Mistakes",
+      "category": "detail",
+      "desc": "alg confusion и weak validation",
+      "size": 14
+    },
+    {
+      "id": 673,
+      "name": "SAML Testing",
+      "category": "detail",
+      "desc": "Методики проверки SAML",
+      "size": 14
+    },
+    {
+      "id": 681,
+      "name": "CSP Bypass",
+      "category": "detail",
+      "desc": "Bypass form-action/script policy",
+      "size": 14
+    },
+    {
+      "id": 682,
+      "name": "WAF Evasion",
+      "category": "detail",
+      "desc": "Bypass filters/libinjection",
+      "size": 14
+    },
+    {
+      "id": 683,
+      "name": "XXE OOB Bypass",
+      "category": "detail",
+      "desc": "Exfiltration через OOB каналы",
+      "size": 14
+    },
+    {
+      "id": 691,
+      "name": "Shodan/ZoomEye",
+      "category": "detail",
+      "desc": "Поиск exposed инфраструктуры",
+      "size": 14
+    },
+    {
+      "id": 692,
+      "name": "Certificate Search",
+      "category": "detail",
+      "desc": "CRT.sh и CT logs",
+      "size": 14
+    },
+    {
+      "id": 693,
+      "name": "Social Mapper",
+      "category": "detail",
+      "desc": "OSINT корреляция профилей",
+      "size": 14
+    }
+  ],
+  "linkData": [
+    {
+      "source": 1,
+      "target": 2
+    },
+    {
+      "source": 1,
+      "target": 3
+    },
+    {
+      "source": 1,
+      "target": 4
+    },
+    {
+      "source": 1,
+      "target": 5
+    },
+    {
+      "source": 1,
+      "target": 6
+    },
+    {
+      "source": 2,
+      "target": 20
+    },
+    {
+      "source": 20,
+      "target": 201
+    },
+    {
+      "source": 20,
+      "target": 202
+    },
+    {
+      "source": 20,
+      "target": 203
+    },
+    {
+      "source": 20,
+      "target": 204
+    },
+    {
+      "source": 20,
+      "target": 205
+    },
+    {
+      "source": 2,
+      "target": 21
+    },
+    {
+      "source": 21,
+      "target": 211
+    },
+    {
+      "source": 21,
+      "target": 212
+    },
+    {
+      "source": 21,
+      "target": 213
+    },
+    {
+      "source": 21,
+      "target": 214
+    },
+    {
+      "source": 21,
+      "target": 215
+    },
+    {
+      "source": 2,
+      "target": 22
+    },
+    {
+      "source": 22,
+      "target": 221
+    },
+    {
+      "source": 22,
+      "target": 222
+    },
+    {
+      "source": 22,
+      "target": 223
+    },
+    {
+      "source": 2,
+      "target": 23
+    },
+    {
+      "source": 23,
+      "target": 231
+    },
+    {
+      "source": 23,
+      "target": 232
+    },
+    {
+      "source": 2,
+      "target": 24
+    },
+    {
+      "source": 24,
+      "target": 241
+    },
+    {
+      "source": 24,
+      "target": 242
+    },
+    {
+      "source": 24,
+      "target": 243
+    },
+    {
+      "source": 24,
+      "target": 244
+    },
+    {
+      "source": 24,
+      "target": 245
+    },
+    {
+      "source": 2,
+      "target": 25
+    },
+    {
+      "source": 25,
+      "target": 251
+    },
+    {
+      "source": 25,
+      "target": 252
+    },
+    {
+      "source": 2,
+      "target": 26
+    },
+    {
+      "source": 26,
+      "target": 261
+    },
+    {
+      "source": 26,
+      "target": 262
+    },
+    {
+      "source": 2,
+      "target": 27
+    },
+    {
+      "source": 27,
+      "target": 271
+    },
+    {
+      "source": 27,
+      "target": 272
+    },
+    {
+      "source": 2,
+      "target": 28
+    },
+    {
+      "source": 28,
+      "target": 281
+    },
+    {
+      "source": 28,
+      "target": 282
+    },
+    {
+      "source": 28,
+      "target": 283
+    },
+    {
+      "source": 28,
+      "target": 284
+    },
+    {
+      "source": 2,
+      "target": 29
+    },
+    {
+      "source": 29,
+      "target": 291
+    },
+    {
+      "source": 29,
+      "target": 292
+    },
+    {
+      "source": 29,
+      "target": 293
+    },
+    {
+      "source": 29,
+      "target": 294
+    },
+    {
+      "source": 29,
+      "target": 295
+    },
+    {
+      "source": 3,
+      "target": 31
+    },
+    {
+      "source": 31,
+      "target": 311
+    },
+    {
+      "source": 31,
+      "target": 312
+    },
+    {
+      "source": 31,
+      "target": 313
+    },
+    {
+      "source": 3,
+      "target": 32
+    },
+    {
+      "source": 32,
+      "target": 321
+    },
+    {
+      "source": 32,
+      "target": 322
+    },
+    {
+      "source": 3,
+      "target": 33
+    },
+    {
+      "source": 33,
+      "target": 331
+    },
+    {
+      "source": 33,
+      "target": 332
+    },
+    {
+      "source": 33,
+      "target": 333
+    },
+    {
+      "source": 3,
+      "target": 34
+    },
+    {
+      "source": 34,
+      "target": 341
+    },
+    {
+      "source": 34,
+      "target": 342
+    },
+    {
+      "source": 3,
+      "target": 35
+    },
+    {
+      "source": 35,
+      "target": 351
+    },
+    {
+      "source": 35,
+      "target": 352
+    },
+    {
+      "source": 3,
+      "target": 36
+    },
+    {
+      "source": 36,
+      "target": 361
+    },
+    {
+      "source": 36,
+      "target": 362
+    },
+    {
+      "source": 3,
+      "target": 37
+    },
+    {
+      "source": 37,
+      "target": 371
+    },
+    {
+      "source": 37,
+      "target": 372
+    },
+    {
+      "source": 37,
+      "target": 373
+    },
+    {
+      "source": 3,
+      "target": 38
+    },
+    {
+      "source": 38,
+      "target": 381
+    },
+    {
+      "source": 38,
+      "target": 382
+    },
+    {
+      "source": 38,
+      "target": 383
+    },
+    {
+      "source": 3,
+      "target": 39
+    },
+    {
+      "source": 39,
+      "target": 391
+    },
+    {
+      "source": 39,
+      "target": 392
+    },
+    {
+      "source": 39,
+      "target": 393
+    },
+    {
+      "source": 4,
+      "target": 41
+    },
+    {
+      "source": 41,
+      "target": 411
+    },
+    {
+      "source": 41,
+      "target": 412
+    },
+    {
+      "source": 41,
+      "target": 413
+    },
+    {
+      "source": 4,
+      "target": 42
+    },
+    {
+      "source": 42,
+      "target": 421
+    },
+    {
+      "source": 42,
+      "target": 422
+    },
+    {
+      "source": 42,
+      "target": 423
+    },
+    {
+      "source": 42,
+      "target": 424
+    },
+    {
+      "source": 42,
+      "target": 425
+    },
+    {
+      "source": 4,
+      "target": 43
+    },
+    {
+      "source": 43,
+      "target": 471
+    },
+    {
+      "source": 43,
+      "target": 472
+    },
+    {
+      "source": 4,
+      "target": 44
+    },
+    {
+      "source": 44,
+      "target": 431
+    },
+    {
+      "source": 44,
+      "target": 432
+    },
+    {
+      "source": 44,
+      "target": 433
+    },
+    {
+      "source": 44,
+      "target": 434
+    },
+    {
+      "source": 44,
+      "target": 435
+    },
+    {
+      "source": 4,
+      "target": 45
+    },
+    {
+      "source": 45,
+      "target": 451
+    },
+    {
+      "source": 45,
+      "target": 452
+    },
+    {
+      "source": 45,
+      "target": 453
+    },
+    {
+      "source": 45,
+      "target": 454
+    },
+    {
+      "source": 45,
+      "target": 455
+    },
+    {
+      "source": 4,
+      "target": 46
+    },
+    {
+      "source": 46,
+      "target": 461
+    },
+    {
+      "source": 46,
+      "target": 462
+    },
+    {
+      "source": 46,
+      "target": 463
+    },
+    {
+      "source": 46,
+      "target": 464
+    },
+    {
+      "source": 46,
+      "target": 465
+    },
+    {
+      "source": 46,
+      "target": 466
+    },
+    {
+      "source": 46,
+      "target": 467
+    },
+    {
+      "source": 46,
+      "target": 468
+    },
+    {
+      "source": 4,
+      "target": 47
+    },
+    {
+      "source": 47,
+      "target": 473
+    },
+    {
+      "source": 47,
+      "target": 474
+    },
+    {
+      "source": 47,
+      "target": 475
+    },
+    {
+      "source": 4,
+      "target": 48
+    },
+    {
+      "source": 48,
+      "target": 481
+    },
+    {
+      "source": 48,
+      "target": 482
+    },
+    {
+      "source": 48,
+      "target": 483
+    },
+    {
+      "source": 48,
+      "target": 484
+    },
+    {
+      "source": 4,
+      "target": 49
+    },
+    {
+      "source": 49,
+      "target": 491
+    },
+    {
+      "source": 49,
+      "target": 492
+    },
+    {
+      "source": 49,
+      "target": 493
+    },
+    {
+      "source": 49,
+      "target": 494
+    },
+    {
+      "source": 5,
+      "target": 51
+    },
+    {
+      "source": 51,
+      "target": 511
+    },
+    {
+      "source": 51,
+      "target": 512
+    },
+    {
+      "source": 51,
+      "target": 513
+    },
+    {
+      "source": 5,
+      "target": 52
+    },
+    {
+      "source": 52,
+      "target": 521
+    },
+    {
+      "source": 52,
+      "target": 522
+    },
+    {
+      "source": 52,
+      "target": 523
+    },
+    {
+      "source": 5,
+      "target": 53
+    },
+    {
+      "source": 53,
+      "target": 531
+    },
+    {
+      "source": 53,
+      "target": 532
+    },
+    {
+      "source": 5,
+      "target": 54
+    },
+    {
+      "source": 54,
+      "target": 541
+    },
+    {
+      "source": 54,
+      "target": 542
+    },
+    {
+      "source": 54,
+      "target": 543
+    },
+    {
+      "source": 5,
+      "target": 55
+    },
+    {
+      "source": 55,
+      "target": 551
+    },
+    {
+      "source": 55,
+      "target": 552
+    },
+    {
+      "source": 55,
+      "target": 553
+    },
+    {
+      "source": 55,
+      "target": 554
+    },
+    {
+      "source": 5,
+      "target": 56
+    },
+    {
+      "source": 56,
+      "target": 561
+    },
+    {
+      "source": 56,
+      "target": 562
+    },
+    {
+      "source": 56,
+      "target": 563
+    },
+    {
+      "source": 56,
+      "target": 564
+    },
+    {
+      "source": 5,
+      "target": 57
+    },
+    {
+      "source": 57,
+      "target": 571
+    },
+    {
+      "source": 57,
+      "target": 572
+    },
+    {
+      "source": 57,
+      "target": 573
+    },
+    {
+      "source": 6,
+      "target": 61
+    },
+    {
+      "source": 61,
+      "target": 611
+    },
+    {
+      "source": 61,
+      "target": 612
+    },
+    {
+      "source": 61,
+      "target": 613
+    },
+    {
+      "source": 6,
+      "target": 62
+    },
+    {
+      "source": 62,
+      "target": 621
+    },
+    {
+      "source": 62,
+      "target": 622
+    },
+    {
+      "source": 62,
+      "target": 623
+    },
+    {
+      "source": 6,
+      "target": 63
+    },
+    {
+      "source": 63,
+      "target": 631
+    },
+    {
+      "source": 63,
+      "target": 632
+    },
+    {
+      "source": 6,
+      "target": 64
+    },
+    {
+      "source": 64,
+      "target": 641
+    },
+    {
+      "source": 64,
+      "target": 642
+    },
+    {
+      "source": 6,
+      "target": 65
+    },
+    {
+      "source": 65,
+      "target": 651
+    },
+    {
+      "source": 65,
+      "target": 652
+    },
+    {
+      "source": 65,
+      "target": 653
+    },
+    {
+      "source": 6,
+      "target": 66
+    },
+    {
+      "source": 66,
+      "target": 661
+    },
+    {
+      "source": 66,
+      "target": 662
+    },
+    {
+      "source": 66,
+      "target": 663
+    },
+    {
+      "source": 6,
+      "target": 67
+    },
+    {
+      "source": 67,
+      "target": 671
+    },
+    {
+      "source": 67,
+      "target": 672
+    },
+    {
+      "source": 67,
+      "target": 673
+    },
+    {
+      "source": 6,
+      "target": 68
+    },
+    {
+      "source": 68,
+      "target": 681
+    },
+    {
+      "source": 68,
+      "target": 682
+    },
+    {
+      "source": 68,
+      "target": 683
+    },
+    {
+      "source": 6,
+      "target": 69
+    },
+    {
+      "source": 69,
+      "target": 691
+    },
+    {
+      "source": 69,
+      "target": 692
+    },
+    {
+      "source": 69,
+      "target": 693
+    },
+    {
+      "source": 211,
+      "target": 311,
+      "cross": true
+    },
+    {
+      "source": 241,
+      "target": 311,
+      "cross": true
+    },
+    {
+      "source": 243,
+      "target": 341,
+      "cross": true
+    },
+    {
+      "source": 231,
+      "target": 351,
+      "cross": true
+    },
+    {
+      "source": 211,
+      "target": 421,
+      "cross": true
+    },
+    {
+      "source": 22,
+      "target": 331,
+      "cross": true
+    },
+    {
+      "source": 244,
+      "target": 373,
+      "cross": true
+    },
+    {
+      "source": 291,
+      "target": 467,
+      "cross": true
+    },
+    {
+      "source": 292,
+      "target": 661,
+      "cross": true
+    },
+    {
+      "source": 281,
+      "target": 391,
+      "cross": true
+    },
+    {
+      "source": 282,
+      "target": 393,
+      "cross": true
+    },
+    {
+      "source": 294,
+      "target": 392,
+      "cross": true
+    },
+    {
+      "source": 203,
+      "target": 423,
+      "cross": true
+    },
+    {
+      "source": 205,
+      "target": 472,
+      "cross": true
+    },
+    {
+      "source": 245,
+      "target": 681,
+      "cross": true
+    },
+    {
+      "source": 251,
+      "target": 468,
+      "cross": true
+    },
+    {
+      "source": 271,
+      "target": 471,
+      "cross": true
+    },
+    {
+      "source": 272,
+      "target": 43,
+      "cross": true
+    },
+    {
+      "source": 553,
+      "target": 46,
+      "cross": true
+    },
+    {
+      "source": 454,
+      "target": 55,
+      "cross": true
+    },
+    {
+      "source": 692,
+      "target": 433,
+      "cross": true
+    }
+  ]
+}

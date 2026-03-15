@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Application Security — Reveal + Graph</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css" id="theme" />
+  <link rel="stylesheet" href="assets/css/app.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides" id="slidesRoot">
+      <section id="overview-slide">
+        <div class="app-shell">
+          <header class="app-header">
+            <h1>WAS-KG</h1>
+            <div class="header-actions">
+              <button id="themeToggleBtn" class="btn btn-secondary" title="Сменить тему">🌙 Dark</button>
+              <button id="hotkeysHelpBtn" class="btn btn-secondary" title="Справка по горячим клавишам">⌨️ Hotkeys</button>
+              <button id="jumpToMapBtn" class="btn btn-secondary">Карта</button>
+              <button id="centerBtn" class="btn">Центр</button>
+              <button id="resetZoomBtn" class="btn">Сброс зума</button>
+            </div>
+          </header>
+
+          <div class="main-layout">
+            <div id="graph-container"></div>
+            <div id="sidebarResizeHandle" class="sidebar-resize-handle" title="Изменить ширину меню"></div>
+
+            <aside class="sidebar" id="sidebar">
+              <div class="panel">
+                <h3>Поиск</h3>
+                <input type="text" id="searchBox" placeholder="Поиск темы..." />
+                <p class="muted">Подсказка: нажми <code>M</code>, чтобы вернуться на карту.</p>
+              </div>
+
+              <div class="panel">
+                <h3>Маршрут выступления</h3>
+                <select id="routePreset">
+                  <option value="quick">Quick (10-12 мин)</option>
+                  <option value="standard" selected>Standard (20-25 мин)</option>
+                  <option value="deep">Deep (35+ мин)</option>
+                </select>
+                <div class="row">
+                  <button id="prevTopicBtn" class="btn btn-secondary">← Пред.</button>
+                  <button id="nextTopicBtn" class="btn btn-secondary">След. →</button>
+                </div>
+                <div class="route-nav-block">
+                  <div class="route-node-group">
+                    <div class="muted route-node-label">Предыдущая вершина</div>
+                    <button id="prevRouteNodeBtn" class="btn btn-secondary route-node-btn" disabled>Предыдущая вершина</button>
+                    <div id="prevRouteHint" class="muted route-hint"></div>
+                  </div>
+                  <div class="route-node-group">
+                    <div class="muted route-node-label">Следующая вершина</div>
+                    <button id="nextRouteNodeBtn" class="btn btn-secondary route-node-btn" disabled>Следующая вершина</button>
+                    <div id="nextRouteHint" class="muted route-hint"></div>
+                  </div>
+                  <button id="routeToStartBtn" class="btn route-start-btn">К началу маршрута</button>
+                </div>
+                <label class="checkbox">
+                  <input type="checkbox" id="showRouteNumbers" checked />
+                  Показывать номера маршрута
+                </label>
+                <div id="routeInfo" class="muted"></div>
+              </div>
+
+              <div class="panel">
+                <h3>Фильтры легенды</h3>
+                <div class="legend-actions">
+                  <button id="legendAllBtn" class="btn btn-small">Все</button>
+                  <button id="legendCoreBtn" class="btn btn-small">Core</button>
+                  <button id="legendResetBtn" class="btn btn-small">Сброс</button>
+                </div>
+                <div id="legendFilters" class="legend-grid"></div>
+                <label class="checkbox">
+                  <input type="checkbox" id="showCrossLinks" checked />
+                  Показывать cross-links
+                </label>
+              </div>
+
+              <div class="panel" id="nodeDetailsPanel">
+                <h3>Связанные вершины</h3>
+                <button id="goToSlideBtn" class="btn btn-secondary">Перейти к слайду</button>
+                <p class="muted">Или используй <code>Ctrl/Cmd + Click</code> по вершине графа. Нажми <code>?</code> для списка hotkeys.</p>
+                <p class="muted connected-caption">Ближайшие вершины от текущей:</p>
+                <ul id="connectedNodesList" class="connected-list"></ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div id="hotkeysOverlay" class="hotkeys-overlay" aria-hidden="true">
+    <div class="hotkeys-modal" role="dialog" aria-modal="true" aria-labelledby="hotkeysTitle">
+      <div class="hotkeys-header">
+        <h3 id="hotkeysTitle">Горячие клавиши</h3>
+        <button id="hotkeysCloseBtn" class="btn btn-secondary" type="button">Закрыть</button>
+      </div>
+      <ul class="hotkeys-list">
+        <li><code>[</code> — предыдущая вершина маршрута</li>
+        <li><code>]</code> — следующая вершина маршрута</li>
+        <li><code>0</code> — перейти в начало маршрута</li>
+        <li><code>M</code> — перейти к карте</li>
+        <li><code>Ctrl/Cmd + Click</code> — открыть слайд вершины</li>
+        <li><code>?</code> или <code>H</code> — открыть/закрыть эту справку</li>
+        <li><code>Esc</code> — закрыть справку</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

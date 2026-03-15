@@ -1,0 +1,8 @@
+services:
+  slides:
+    build: .
+    container_name: websec-slides
+    ports:
+      - "8081:80"
+    restart: unless-stopped
+
